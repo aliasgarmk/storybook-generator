@@ -1,0 +1,3 @@
+# Claude Code local/session state - personal, not shared project config
+.claude/settings.local.json
+.claude/scheduled_tasks.lock

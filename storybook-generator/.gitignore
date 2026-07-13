@@ -1,0 +1,5 @@
+target/
+output/
+*.png
+dependency-reduced-pom.xml
+Story Generator.pdf
